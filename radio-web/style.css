@@ -159,6 +159,13 @@ body {
     background: #1a1a2e;
     border-radius: 6px;
     border: 1px solid #2a2a44;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.indicator:hover {
+    background: #2a2a44;
+    border-color: #66ffaa44;
 }
 
 .led {

@@ -169,6 +169,12 @@ function updateFrequency(freq) {
     }
 }
 
+// ─── Jump to station frequency ────────────────────────────────────────────
+function setStation(freq) {
+    tuneSlider.value = freq;
+    updateFrequency(freq);
+}
+
 tuneSlider.addEventListener('input', () => {
     updateFrequency(parseInt(tuneSlider.value));
 });
