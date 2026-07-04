@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio Sim — Phase 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="radio">
+        <div class="faceplate">
+            <div class="brand">VIRTUAL AIR</div>
+            <div class="model">PHASE 5 — CONTINUOUS TUNER</div>
+
+            <div class="display">
+                <div class="freq-label">FREQUENCY</div>
+                <div class="freq-value" id="freqDisplay">5000</div>
+                <div class="freq-unit">Hz</div>
+            </div>
+
+            <div class="dial-area">
+                <div class="dial-bg">
+                    <div class="station-mark" style="left: calc(5000/20000*100%);">S1<br><small>5k</small></div>
+                    <div class="station-mark" style="left: calc(15000/20000*100%);">S2<br><small>15k</small></div>
+                </div>
+                <input type="range" id="tuneSlider" class="tune-slider"
+                       min="0" max="20000" value="5000" step="1">
+            </div>
+
+            <div class="info">
+                <div class="indicator" id="indicator1">
+                    <span class="led" id="led1"></span> Station 1 (5 kHz)
+                </div>
+                <div class="indicator" id="indicator2">
+                    <span class="led" id="led2"></span> Station 2 (15 kHz)
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="playBtn" class="btn-play">▶ PLAY</button>
+                <div class="status" id="status">Loading audio...</div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
