@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Generated output files
+outputfiles/
+
+# Compiled binaries
+test_wav
+test_open
+build/debug_sim
+build/radio_sim
+
+# Scratch test sources
+test_wav.cpp
+test_open.cpp
+
+# Editor/IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
