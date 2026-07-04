@@ -68,7 +68,10 @@ class TunerProcessor extends AudioWorkletProcessor {
         const s2 = station2[0];
         const out = output[0];
 
-        const n = 128; // render quantum size
+        // Use whatever block size the engine gave us — don't assume 128.
+        // 128 is the common render quantum, but the spec says use
+        // output[0].length to be safe.
+        const n = out.length;
 
         for (let i = 0; i < n; i++) {
             // Generate carriers with continuous phase
